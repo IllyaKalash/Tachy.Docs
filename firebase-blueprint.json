@@ -1,0 +1,25 @@
+{
+  "__meta": {
+    "format": "1.0",
+    "description": "Firestore schema for the Document Editor"
+  },
+  "collections": {
+    "users": {
+      "__description": "User profiles",
+      "uid": "string",
+      "email": "string",
+      "displayName": "string",
+      "photoURL": "string",
+      "createdAt": "timestamp",
+      "lastLoginAt": "timestamp"
+    },
+    "documents": {
+      "__description": "User created documents",
+      "userId": "string",
+      "title": "string",
+      "content": "string",
+      "updatedAt": "timestamp",
+      "createdAt": "timestamp"
+    }
+  }
+}

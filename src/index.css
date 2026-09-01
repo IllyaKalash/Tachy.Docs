@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-deep-navy: #071B59;
+  --color-azure: #18B6F6;
+  --color-digital: #3D7BFF;
+  --color-violet: #6A3FF5;
+  --color-mist: #F4F6FB;
+  
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-solid: var(--panel-solid);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent2: var(--accent2);
+  --color-border: var(--border);
+
+  --font-brand: 'Space Grotesk', Inter, system-ui, sans-serif;
+  --font-ui: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  
+  --radius-xl: var(--radius);
+}
+
+@layer base {
+  :root {
+    --deep-navy: #071B59; 
+    --azure: #18B6F6; 
+    --digital: #3D7BFF; 
+    --violet: #6A3FF5; 
+    --mist: #F4F6FB;
+    --radius: 22px;
+  }
+  
+  :root, :root[data-theme="dark"] {
+    --bg: #050814; 
+    --panel: rgba(16,28,60,.75); 
+    --panel-solid: #0c1530;
+    --panel-subtle: #101c3c;
+    --text: #eaf1ff; 
+    --muted: #93a4cf; 
+    --accent: #18B6F6; 
+    --accent2: #6A3FF5;
+    --border: rgba(120,160,255,.16);
+    --card-shadow: 0 10px 30px -10px rgba(0,0,0,0.5);
+  }
+  
+  :root[data-theme="light"] {
+    --bg: #F4F6FB; 
+    --panel: #ffffff; 
+    --panel-solid: #ffffff;
+    --panel-subtle: #e8eef8;
+    --text: #071B59; 
+    --muted: #5b6b8c;
+    --accent: #18B6F6; 
+    --accent2: #6A3FF5; 
+    --border: rgba(7,27,89,.12);
+    --card-shadow: 0 10px 30px -10px rgba(7,27,89,0.06);
+  }
+  
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-ui);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 10px;
+    border: 3px solid var(--bg);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--muted);
+  }
+  .ProseMirror {
+    min-height: 100%;
+  }
+
+  .ProseMirror > *:first-child {
+    margin-top: 0 !important;
+  }
+
+  .ProseMirror p {
+    margin-bottom: 0.75em;
+    line-height: 1.6;
+  }
+
+  .ProseMirror h1, .ProseMirror h2, .ProseMirror h3, .ProseMirror h4 {
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+    line-height: 1.25;
+  }
+}
+
+@media print {
+  @page {
+    size: auto;
+    margin: 20mm;
+  }
+  
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 12pt;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  header, 
+  nav, 
+  aside, 
+  .print\:hidden,
+  button:not(.print-include) {
+    display: none !important;
+  }
+
+  article {
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .ProseMirror {
+    color: #000000 !important;
+  }
+
+  .ProseMirror h1, 
+  .ProseMirror h2, 
+  .ProseMirror h3, 
+  .ProseMirror h4, 
+  .ProseMirror h5, 
+  .ProseMirror h6, 
+  .ProseMirror table, 
+  .ProseMirror img, 
+  .ProseMirror figure {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .ProseMirror p {
+    orphans: 3;
+    widows: 3;
+  }
+}
+

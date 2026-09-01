@@ -1,0 +1,6 @@
+{
+  "name": "Tachys.Docs",
+  "description": "A browser-based document editor for the Tachys suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
