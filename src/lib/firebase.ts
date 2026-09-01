@@ -3,14 +3,14 @@ import { getAuth, GoogleAuthProvider } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const fallbackConfig = {
-  "projectId": "tachysdocs",
-  "appId": "1:230208866688:web:320cd80e68022e2ad05965",
-  "apiKey": "AIzaSyAxjk9UZSJxW8M_u_aoduTtmAVU5QJ608o",
-  "authDomain": "tachysdocs.firebaseapp.com",
+  "projectId": "your-project-id",
+  "appId": "your-app-id",
+  "apiKey": "your-firebase-api-key",
+  "authDomain": "your-project-id.firebaseapp.com",
   "firestoreDatabaseId": "(default)",
-  "storageBucket": "tachysdocs.firebasestorage.app",
-  "messagingSenderId": "230208866688",
-  "measurementId": "G-5W8DYZ9V31"
+  "storageBucket": "your-project-id.firebasestorage.app",
+  "messagingSenderId": "your-messaging-sender-id",
+  "measurementId": "your-measurement-id"
 };
 
 let app: any;
