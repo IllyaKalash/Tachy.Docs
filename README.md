@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop" width="100%" height="240" style="object-fit: cover; border-radius: 12px; opacity: 0.85;" alt="Tachys.Docs Banner">
+  <img src="banner.jpg" width="100%" style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);" alt="Tachys.Docs Banner">
   
   <h3>A document editor for the Tachys suite — write, save, export.</h3>
   
